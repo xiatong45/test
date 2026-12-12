@@ -11,22 +11,25 @@
       <br />
       <b>夏瞳</b>
       <br />
-      <sub>Maintainer</sub>
+      <sub>创作者</sub>
     </td>
     <td align="center" width="140">
         <a href="https://github.com/qin45">
             <img src="https://github.com/qin45.png?size=120" width="80" height="80" alt="芹" />
+        </a>
       <br />
       <b>芹</b>
       <br />
-      <sub>Code &amp; Docs</sub>
+      <sub>指导者</sub>
     </td>
     <td align="center" width="140">
+        <a href="https://github.com/deepseek-ai">
       <img src="https://github.com/deepseek-ai.png?size=120" width="80" height="80" alt="DeepSeek" />
+        </a>
       <br />
       <b>DeepSeek</b>
       <br />
-      <sub>Algorithm</sub>
+      <sub>技术顾问</sub>
     </td>
   </tr>
 </table>
